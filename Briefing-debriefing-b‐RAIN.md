@@ -1,4 +1,3 @@
-# Briefing 
 ## Team                                                                                                                 
 * Lemuel Magsino
 * Ronaldo Bernadina
